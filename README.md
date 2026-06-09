@@ -1,2 +1,2 @@
 # My-BANK
-an bank account recovery site
+A bank account recovery site
